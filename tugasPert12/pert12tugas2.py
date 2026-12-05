@@ -5,7 +5,7 @@ import streamlit as st
 st.title("Dashboard Pengeluaran Bulanan")
 
 # Membaca data CSV
-df = pd.read_csv("pengeluaran_bulanan.csv")
+df = pd.read_csv("pengeluaran_bulanan(1).csv")
 
 # Sidebar untuk memilih kategori
 kategori = st.sidebar.selectbox(
